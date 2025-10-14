@@ -1,0 +1,43 @@
+{
+  "name": "svelte-svg-loader",
+  "version": "1.0.0",
+  "description": "Svelte/Vite loader that turns SVG files into Svelte components with SVGO optimization.",
+  "keywords": [
+    "Svelte",
+    "SvelteKit",
+    "Vite",
+    "SVG",
+    "SVGO"
+  ],
+  "homepage": "https://github.com/akhtarialireza/svelte-svg-loader#readme",
+  "bugs": "https://github.com/akhtarialireza/svelte-svg-loader/issues",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/akhtarialireza/svelte-svg-loader.git"
+  },
+  "license": "MIT",
+  "author": "Alireza Akhtari <alireza@akhtari.dev> (https://akhtari.dev)",
+  "exports": {
+    ".": {
+      "default": "./dist/index.js",
+      "types": "./types/index.d.ts"
+    }
+  },
+  "files": [
+    "dist",
+    "types"
+  ],
+  "scripts": {
+    "build": "rimraf ./dist && tsc"
+  },
+  "dependencies": {
+    "svgo": "^4.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.7.2",
+    "rimraf": "^6.0.1",
+    "svelte": "^5.40.0",
+    "typescript": "^5.9.3",
+    "vite": "^7.1.10"
+  }
+}
